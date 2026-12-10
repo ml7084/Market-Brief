@@ -1,0 +1,1132 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T22:33:00+00:00",
+ "timezone": "America/New_York",
+ "window": {
+  "since": "2026-12-09T15:19+00:00",
+  "until": "2026-12-10T22:26+00:00"
+ },
+ "brief": {
+  "notification_title": "Fed hike + AI scare: S&P -2.9%, SMH stop triggered",
+  "market_summary": "The Fed raised rates to 4.00–4.25% and pencilled in two more hikes for 2027. An AI-financing scare followed, and US stocks had their worst day in more than a month: S&P 500 −2.91% to 7,046.57, Dow −1,587 points, Nasdaq −3.03%, semis (SMH) −5.11%, VIX 26.23. Treasuries barely helped. The 10-year closed at 4.929% (−0.8bp), high yield (HYG) fell 0.51%, gold fell 2.54% and the dollar rose 0.96%, so T-bills and the dollar were the only hedges that worked. Brent held near $90 (snapshot $89.59) as Hormuz tanker attacks offset large US inventory builds. Crypto broke down again: BTC fell 5.6% to $47,434 and is down 35.8% in a month.",
+  "since_last": "Timing note: this is written after Thursday's US close (17:26 ET) for Friday's session. I have no live overnight futures read; ES was at 7,040 at 21:59 UTC, in line with the cash close. What changed since Wednesday morning:\n- **The Fed (n135).** It hiked 25bp, unanimously. The 2027 median dot rose to 4.6% from 4.1%, which means two more hikes. The long-run dot rose to 3.4% from 3.2%.\n- **November CPI.** In line: core +0.2% m/m, headline −0.1% m/m and 3.7% y/y.\n- **The equity selloff (n17, n2).** Stocks fell about 3% on three things:\n  - Nscale paused a data-center build tied to a $44.6B Anthropic deal (n26).\n  - Nvidia's 10-Q warned of possible \"material\" export-control fines, and lawmakers criticised Huang after his hearing (n29, n3).\n  - The Fed's guidance for more hikes.\n- **Broadcom** beat and guided higher. It rose about 1%, but SMH still fell 5.1% to $413.49. That is below the $415 trigger, so last brief's sell rule has fired.\n- **Bitcoin** never got back above $50K (n84) and is now right at the old $47K reset level.\n- **Bonds.** The curve flattened to a two-year low (n86). The 30-year auction tailed 1.1bp, and the November deficit was up 28% from a year earlier (n78).\n- **Trump** called Fed policy \"insane\" and blamed it for the selloff (n7, n58).\n- **Costco** reported after the close: comparable sales +11%, EPS above consensus.",
+  "economic_data": [
+   {
+    "release": "FOMC rate decision (upper bound)",
+    "status": "released",
+    "when": "Wed 9 Dec 14:00 ET",
+    "actual": "4.25% (+25bp, unanimous)",
+    "expected": "4.25%",
+    "previous": "4.00%",
+    "takeaway": "The hike was fully priced. The message was hawkish: more hikes are coming, and Chair Warsh said the dot plot could be phased out next year. The front end stays anchored high (3-month bill 4.36%, 1-year 4.70%), which supports the dollar and squeezes risk assets that depend on cheap financing."
+   },
+   {
+    "release": "FOMC median dot, end-2027 (and longer run)",
+    "status": "released",
+    "when": "Wed 9 Dec 14:00 ET",
+    "actual": "4.6% (longer run 3.4%)",
+    "expected": "n/a (longer run 3.4%)",
+    "previous": "4.1% (longer run 3.2%)",
+    "takeaway": "That is two more hikes in 2027, and a higher neutral rate. This tripped last brief's 'skip the IEF tranche' rule. A higher long-run dot argues against expecting a large structural fall in long yields even as growth slows."
+   },
+   {
+    "release": "CPI (Nov) - core m/m; headline m/m and y/y",
+    "status": "released",
+    "when": "Thu 10 Dec 08:30 ET",
+    "actual": "Core +0.2% m/m (2.9% y/y); headline −0.1% m/m, 3.7% y/y",
+    "expected": "Core +0.2%; headline −0.1% / 3.7%",
+    "previous": "Core +0.3% m/m",
+    "takeaway": "Exactly in line. Gasoline fell 8.6% but shelter rose 0.4%. The 10-year touched about 4.99% after the release and then reversed. The print was too clean to dent the hawkish dots, so it did nothing to stop the equity selloff."
+   },
+   {
+    "release": "Initial jobless claims (week to 5 Dec)",
+    "status": "released",
+    "when": "Thu 10 Dec 08:30 ET",
+    "actual": "193K",
+    "expected": "191K",
+    "previous": "181K",
+    "takeaway": "Drifting higher, but the labour market is still tight (continuing claims 1.661M, −51K). Nothing here forces the Fed to back off its hikes."
+   },
+   {
+    "release": "Atlanta Fed GDPNow (Q4)",
+    "status": "released",
+    "when": "Thu 10 Dec",
+    "actual": "1.5%",
+    "expected": "1.6%",
+    "previous": "1.6% (3.1% before Wednesday's update)",
+    "takeaway": "The tracker has halved in two days. Growth is slowing into the hikes, which explains the curve flattening and is the best long-run argument for duration."
+   },
+   {
+    "release": "Existing home sales (Nov)",
+    "status": "released",
+    "when": "Thu 10 Dec 10:00 ET",
+    "actual": "3.49M (−6.2%)",
+    "expected": "3.65M",
+    "previous": "3.72M",
+    "takeaway": "A big miss, with the 30-year mortgage rate at 7.35% (MBA). Housing is the clearest place where the hikes are already biting."
+   },
+   {
+    "release": "NFIB small business optimism (Nov)",
+    "status": "released",
+    "when": "Tue 9 Dec 06:00 ET",
+    "actual": "95.2",
+    "expected": "98.0",
+    "previous": "97.8",
+    "takeaway": "Another soft-data miss. Combined with productivity at +4.9% and unit labour costs at −2.0%, it argues against a wage-price spiral."
+   },
+   {
+    "release": "EIA weekly inventories (crude / gasoline / distillates)",
+    "status": "released",
+    "when": "Thu 10 Dec 10:30 ET",
+    "actual": "+2.36M / +4.42M / +5.89M",
+    "expected": "+1.5M / +1.7M / +1.9M",
+    "previous": "+3.29M / +1.14M / +1.19M",
+    "takeaway": "Builds across crude and products, all larger than expected. This is bearish for crude and cracks and caps Brent near $90 unless the Hormuz risk escalates."
+   },
+   {
+    "release": "30-year bond auction ($22B reopening)",
+    "status": "released",
+    "when": "Thu 10 Dec 13:00 ET",
+    "actual": "5.300%, bid-to-cover 2.57",
+    "expected": "5.289% when-issued",
+    "previous": "n/a",
+    "takeaway": "A 1.1bp tail, possibly the third in a row. With the November deficit up 28% from a year earlier, demand for long bonds is soft, which is one reason long yields didn't fall on a 3% equity drop."
+   },
+   {
+    "release": "UK GDP m/m (Oct)",
+    "status": "upcoming",
+    "when": "Fri 11 Dec 02:00 ET",
+    "actual": "",
+    "expected": "0.1%",
+    "previous": "0.2%",
+    "takeaway": "Minor for US assets. A weak print would add to the global-slowdown story and lend a little support to the dollar."
+   },
+   {
+    "release": "PPI and Empire State survey (Nov/Dec)",
+    "status": "upcoming",
+    "when": "Tue 15 Dec 08:30 ET",
+    "actual": "",
+    "expected": "n/a",
+    "previous": "n/a",
+    "takeaway": "The first inflation read after the hike. A soft PPI plus the falling GDPNow would start to challenge the two-hike dots and open the door to IEF."
+   },
+   {
+    "release": "Retail sales, industrial production, flash PMIs",
+    "status": "upcoming",
+    "when": "Wed 16 Dec",
+    "actual": "",
+    "expected": "n/a",
+    "previous": "n/a",
+    "takeaway": "The key growth test for my bills-over-duration stance. Weak retail sales would bull-flatten the curve further and could trigger a rotation from SGOV into IEF."
+   }
+  ],
+  "earnings": [
+   {
+    "ticker": "AVGO",
+    "company": "Broadcom",
+    "status": "reported",
+    "timing": "Wed 9 Dec after close",
+    "result": "Adjusted EPS $3.91 vs $3.75–3.83, revenue $35.4B (+97% y/y) vs about $34.9B, next-quarter revenue guide about $38.7B (per research). Our calendar shows $3.60 vs $3.45, a 4.4% beat, so the EPS basis differs between sources; it is a beat either way.",
+    "takeaway": "AI demand is intact. The stock rose about 1% on a day SMH fell 5.1%. The selloff is about how AI gets financed and regulated, not about chip demand, which makes AVGO the first name on my list to rebuild once SMH stabilises."
+   },
+   {
+    "ticker": "ADBE",
+    "company": "Adobe",
+    "status": "reported",
+    "timing": "Wed 9 Dec after close",
+    "result": "Adjusted EPS $6.38 vs about $6.09–6.33, revenue $6.87B vs $6.83B. FY27 revenue guide is $27.9–28.1B vs $29.02B consensus, about 4% light. Our calendar shows $5.14 vs $5.11.",
+    "takeaway": "A beat with a weak guide. Shares fell 5–6.5%. The market keeps punishing software that may be exposed to AI disruption, and Burry's reported bet (n62) doesn't change the guidance trend."
+   },
+   {
+    "ticker": "COST",
+    "company": "Costco",
+    "status": "reported",
+    "timing": "Thu 10 Dec after close",
+    "result": "EPS $5.66 vs about $4.92–4.94, including a $0.26 benefit from tariff refunds. CNBC says adjusted EPS missed by $0.02, so the basis is unclear. Revenue $75.77B vs $74.98B; comparable sales +11%.",
+    "takeaway": "The consumer is still spending, especially at value retailers. Shares were up 0.4–0.9% after hours. It's a defensive bright spot, but too small to move the index."
+   },
+   {
+    "ticker": "CIEN",
+    "company": "Ciena",
+    "status": "reported",
+    "timing": "Thu 10 Dec before open",
+    "result": "EPS $1.89 vs $2.08 per CNBC. Our calendar's estimate was $1.76, so sources disagree on the bar.",
+    "takeaway": "Down about 11%. AI-networking names have no room for error right now, which is consistent with the semis de-rating."
+   },
+   {
+    "ticker": "ORCL",
+    "company": "Oracle",
+    "status": "upcoming",
+    "timing": "Mon 14 Dec after close",
+    "result": "Estimated EPS $1.56 vs $1.95 a year ago.",
+    "takeaway": "The next real test of AI financing: capex plans, debt load and contracted backlog. A reassuring report with SMH back above $440 is what would make me rebuild semis. A capex cut or funding stress would extend the selloff."
+   },
+   {
+    "ticker": "HEI",
+    "company": "Heico",
+    "status": "upcoming",
+    "timing": "Tue 15 Dec after close",
+    "result": "Estimated EPS $1.62 vs $1.33 a year ago.",
+    "takeaway": "An aerospace aftermarket quality name. It is a read on industrials, which fell 3.63% on Thursday as Caterpillar dropped 7.8%."
+   }
+  ],
+  "sections": [
+   {
+    "asset_class": "us_equities",
+    "sentiment": "bearish",
+    "summary": "A hawkish Fed collided with AI-financing worries, and the S&P 500 fell 2.91% for its worst day since early November. Semis and AI infrastructure led the decline, but it spread to industrials (Caterpillar) and small caps. Broadcom's beat couldn't lift the group, which tells you the market is now pricing financing and regulatory risk rather than demand.",
+    "key_points": [
+     "S&P 500 7,046.57 (−2.91%; −4.85% on the week, −6.31% on the month). Dow −1,586.58 (−3.13%), Russell 2000 −2.99%, VIX 26.23 (+26.5%).",
+     "SMH −5.11% to $413.49 (−11.87% on the week); XLK −4.15%. Nvidia −5.5%, AMD −6.9%, Intel −7.4%, CoreWeave −6.4%, Nebius −9.9%. Broadcom about +1%.",
+     "The drivers: Nscale paused a data center tied to a $44.6B Anthropic deal (n26); Nvidia's 10-Q flagged possible fines and Huang had a hostile hearing (n29, n3); Caterpillar fell 7.8% and is 50% below its June high (n30).",
+     "Defensive sectors fell less: XLP −1.62%, XLE −1.64%. Costco's comparable sales rose 11% (reported after the close)."
+    ],
+    "headline_ids": [
+     "n17",
+     "n2",
+     "n26",
+     "n29",
+     "n3",
+     "n30",
+     "n18",
+     "n79",
+     "n94"
+    ]
+   },
+   {
+    "asset_class": "bonds",
+    "sentiment": "mixed",
+    "summary": "The front end is pinned by the hikes while the long end falls on slowing growth, so the curve flattened to a two-year low. But Treasuries did almost nothing to cushion a 3% equity drop, and high yield sold off. A tailing 30-year auction, a 28% larger deficit and political attacks on the Fed are keeping long-end buyers cautious.",
+    "key_points": [
+     "10-year 4.929% (−0.8bp on the day, −14.7bp on the week); it touched about 4.99% after CPI. The 3-month bill rose 2.7bp on the week, so the curve flattened from both ends. 2s10s is +15bp, 3m10y +57bp.",
+     "The bill curve prices more hikes: 3-month 4.36%, 6-month 4.54%, 1-year 4.70%.",
+     "Credit is splitting: HYG −0.51% vs LQD +0.09%, which shows spreads widening at the risky end (n18).",
+     "The 30-year auction came in at 5.300%, a 1.1bp tail (bid-to-cover 2.57). The November deficit was up 28% from a year earlier (n78). Trump is attacking Warsh (n7, n58), and the White House inquiry into Governor Cook meets Monday."
+    ],
+    "headline_ids": [
+     "n86",
+     "n125",
+     "n135",
+     "n155",
+     "n78",
+     "n18",
+     "n7",
+     "n58"
+    ]
+   },
+   {
+    "asset_class": "brent_oil",
+    "sentiment": "mixed",
+    "summary": "Brent is stuck around $90. Tanker attacks near Hormuz and Fujairah support it; large US inventory builds, a stronger dollar and 2027 oversupply forecasts pull it down. Thursday's settlement was slightly higher (Reuters-based reports give $90.18–90.38, a conflict I couldn't resolve), but it drifted to $89.59 after the settle and is down 3.6% on the week.",
+    "key_points": [
+     "Brent $89.59 (−0.12% on the day, −3.60% on the week); WTI $81.37. FXEmpire flags $80 support for WTI (n160).",
+     "EIA builds were all larger than expected: crude +2.36M, gasoline +4.42M, distillates +5.89M barrels. Cushing drew 0.53M.",
+     "Supporting prices: tanker attacks, with tankers idling outside Hormuz (n63, n159), and OPEC's November output fell (n161). Weighing on prices: the dollar +0.96%, oil back at pre-war levels (n165), Barclays' 2027 forecast of $88 (n168) and a WSJ survey expecting lower prices in 2027 (n71).",
+     "No new OPEC+ decision found. XLE −1.64% held up better than the market."
+    ],
+    "headline_ids": [
+     "n63",
+     "n159",
+     "n165",
+     "n168",
+     "n71",
+     "n91",
+     "n161"
+    ]
+   },
+   {
+    "asset_class": "crypto_l1",
+    "sentiment": "bearish",
+    "summary": "Bitcoin failed to reclaim $50K after the Fed and fell 5.6% to $47,434. That erases most of the 17% bounce from the weekend low near $40.8K and puts it right at last brief's $47K reset level. Crypto is trading as high-beta Nasdaq with a strong-dollar headwind, and the leverage flush continues.",
+    "key_points": [
+     "BTC $47,434 (−5.58% on the day, −35.75% on the month, about −45.8% year to date per n19). ETH $1,463 (−29% on the month), SOL $58.92 (−13.9% on the week), BNB −13.9% and TON −14.2% on the week.",
+     "Bitcoin long liquidations are near $10B for Q4, the second-highest on record (n103). Strategy trades 32% below the value of its bitcoin (n74), which weakens the biggest corporate buyer's ability to keep buying. JPMorgan left BTC out of its 2027 outlook (n77).",
+     "Offsets: BTC ETFs took in +$418M on 8 Dec, and n112 reports $379M of post-hike inflows (date unverified). Stablecoin supply grew by about $900M each on SOL and ETH (n41). Flows for 9–10 Dec are unconfirmed, so check Farside.",
+     "Quantum-security upgrades are an overhang: Coinbase targets 19 January for its migration (n80), and Bitcoin Core and Ethereum have proposals in progress (n75, n51)."
+    ],
+    "headline_ids": [
+     "n14",
+     "n84",
+     "n103",
+     "n74",
+     "n77",
+     "n112",
+     "n41",
+     "n19",
+     "n80"
+    ]
+   }
+  ],
+  "instructor_take": "I'd mostly ignore the CPI print. It came in exactly as expected. What matters is what the Fed told us on Wednesday: two more hikes in 2027 (median 4.6%) and a higher long-run rate, 3.4% instead of 3.2%. That is the Fed saying the neutral rate is higher than we thought. It lands just as the AI buildout depends most on cheap credit. Nscale pausing a $44.6B Anthropic project is the first visible crack, and HYG falling while LQD rose says lenders are noticing.\n\nMost people will miss that Treasuries didn't hedge a 3% equity drop. The 10-year moved less than 1bp, gold fell 2.5% and bitcoin 5.6%, and only the dollar and T-bills held up. That is what a policy-driven selloff looks like. It means a stock-and-bond portfolio cushions you less than you think.\n\nSo my positioning is plain:\n- Carry out the SMH sale the rule called for.\n- Put the cash in T-bills paying about 4.4%.\n- Keep crypto at zero until it proves itself.\n\nI'm not calling a bear market. The S&P is only 6.3% below a month ago, and with VIX at 26 the bounces will be violent, so I'm not selling broad index funds. I'm cutting the piece most sensitive to rates and financing.\n\nTwo things would change my mind: a clearly dovish Waller on Friday, or soft PPI and retail sales next week on top of a GDPNow already down to 1.5%. Either would make duration (IEF), not bills, the trade I'd want. Oracle's report on Monday is the next real test of whether AI financing holds.",
+  "top_ideas": [
+   {
+    "rank": 1,
+    "asset_class": "bonds",
+    "instrument": "SGOV",
+    "direction": "add",
+    "title": "Park cash in T-bills: the one hedge that worked",
+    "one_liner": "Bills pay ~4.4% and rise with each hike; park cash in SGOV",
+    "thesis": "The Fed has signalled two more hikes in 2027, so bill yields (3-month 4.36%, 1-year 4.70%) should rise from here, and SGOV collects each hike as its bills roll. On Thursday's 3% equity drop, long Treasuries, gold, high yield and crypto all failed as hedges; only bills and the dollar held. For part of the money, a 6-month (4.54%) or 1-year (4.70%) bill locks in today's hike pricing.",
+    "reasoning": "I start with what the Fed actually changed: the 2027 median moved from 4.1% to 4.6% and the long-run dot from 3.2% to 3.4%. SGOV holds bills that mature within weeks, so each hike shows up in its yield almost immediately with essentially no price risk. Then I look at how hedges behaved under stress: the S&P fell 2.91%, yet the 10-year moved only 0.8bp, gold fell 2.5% and HYG fell 0.5%. When the Fed itself is the shock, stocks and bonds stop offsetting each other, and cash is the clean hedge. The long end also carries extra risks: a deficit up 28% from a year earlier, a 30-year auction that tailed, and Trump's attacks on the Fed ahead of Monday's Cook inquiry. Investors want extra yield for those risks, which is why I prefer bills to IEF for now. IEF would win if growth breaks quickly, and GDPNow falling from 3.1% to 1.5% says that could happen. But my own rule said no duration while two more hikes are pencilled in, and the market hasn't yet confirmed the turn. I'd change my mind if Waller or Cook signals the 2027 hikes are off, or if PPI and retail sales come in weak enough to pull the 2-year clearly lower. Then I'd move a third into IEF. Newer investors often assume 'bonds = safety'. Whether bonds protect you depends on what's causing the fall.",
+    "catalysts": [
+     "Fri 11 Dec 14:00 ET: Waller; about 14:15 ET Cook",
+     "Mon 14 Dec: White House inquiry into Gov. Cook",
+     "Tue 15 Dec: PPI",
+     "Wed 16 Dec: retail sales, industrial production, flash PMIs"
+    ],
+    "risks": [
+     "A sharp equity rebound (Santa rally, political pressure on the Fed) means opportunity cost",
+     "A quick Fed reversal would lower bill yields, and IEF would outperform",
+     "A sudden growth scare would rally duration faster than I can rotate"
+    ],
+    "entry": "Buy at Friday's open with the SMH proceeds and idle cash. SGOV barely moves in price, so timing doesn't matter. If you want to lock in today's hike pricing, split up to a third into a 6-month (4.54%) or 1-year (4.70%) Treasury bill.",
+    "invalidation": "A clear Fed pivot. That means Waller or Cook saying the 2027 hikes are off, or weak PPI and retail sales that drag the 2-year (now 4.78%) below about 4.50%. Then move a third into IEF.",
+    "horizon": "weeks",
+    "conviction": "high",
+    "sizing": "Take cash plus bills to about 15–25% of the portfolio, including the SMH proceeds."
+   },
+   {
+    "rank": 2,
+    "asset_class": "us_equities",
+    "instrument": "SMH",
+    "direction": "sell",
+    "title": "SMH broke $415: sell the rest as planned",
+    "one_liner": "SMH closed $413.49, under $415: sell the rest at Friday's open",
+    "thesis": "Last brief's rule said to sell the remaining SMH at the next open if it closed below $415 on Thursday; it closed at $413.49. Broadcom beat and guided higher, yet the group still fell 5.1%. That tells me AI financing and regulation, not demand, are driving prices, and higher rates make that worse. Rebuild only above $440, with Oracle as the next test.",
+    "reasoning": "The decision was made in advance. My job today is to carry it out, not reopen it. The evidence behind it got stronger. Broadcom delivered revenue up 97% and a next-quarter guide of about $38.7B, yet SMH fell 5.1% the next day. When good earnings can't lift a group, the problem is upstream. Nscale pausing a build tied to a $44.6B Anthropic deal (n26) says the money funding AI data centers is getting harder to find, just as the Fed raises rates. Nvidia's possible fines and a hostile hearing (n29, n3) add regulatory risk on top. That is a valuation story, not an earnings story, and valuations shrink when rates rise and credit tightens. HYG is down while LQD is up. I'm selling SMH rather than the S&P because semis are the market's most volatile exposure to that financing chain: down 14.5% in a month against 6.3% for the index. I'd change my mind on a close back above $440, or if Oracle on 14 December shows its spending plans and financing intact and semis hold their gains. The trap is that a stop rule feels worst on exactly the day it fires. If I'm wrong, rebuying above $440 costs about 6%, and that is the price of the insurance.",
+    "catalysts": [
+     "Fri 11 Dec open: execute the sale",
+     "Fri 11 Dec 14:00 ET: Waller",
+     "Mon 14 Dec after close: Oracle earnings",
+     "Tue 15 Dec PPI; Wed 16 Dec retail sales"
+    ],
+    "risks": [
+     "Short-covering bounce after an 11.9% weekly drop means selling near a low",
+     "Oracle reassures and the AI trade snaps back",
+     "Huang's anti-smuggling plan (n1) and the stalled export-control bills (n21) could ease regulatory fear"
+    ],
+    "entry": "Sell the remainder Friday. If SMH opens higher, sell into the strength at once. If it gaps down more than 3%, place a limit at $413.50 for the first hour, then sell whatever is left at market by 11:00 ET. Move the proceeds to SGOV.",
+    "invalidation": "A daily close above $440 means buy back half. After Oracle (14 Dec), a close above $455 means rebuild the rest. AVGO is the preferred single-name rebuild given its relative strength.",
+    "horizon": "weeks",
+    "conviction": "medium",
+    "sizing": "Sell to zero dedicated semis exposure. Broad index holdings stay as they are."
+   },
+   {
+    "rank": 3,
+    "asset_class": "crypto_l1",
+    "instrument": "IBIT",
+    "direction": "avoid",
+    "title": "Bitcoin re-entry rule failed; stay out of IBIT",
+    "one_liner": "BTC missed $50K; IBIT re-entry rule reset, stay out",
+    "thesis": "BTC never got back above $50K after the Fed (n84) and now sits at $47,434, right at the $47K level that resets the rule, so no entry. Over the past month BTC has fallen 35.8%, about five times the Nasdaq's 6.9% drop, with a rising dollar and continued forced selling by leveraged traders. Re-enter only on evidence, not because the price looks cheap.",
+    "reasoning": "Last brief's rule needed BTC to close above $50K with net ETF inflows. It failed on the first condition, and the rule saved roughly 5%. Look at the setup now. BTC fell 5.6% on a day the Nasdaq fell 3%, and over the past month it has fallen about five times as much, while the dollar rose 1% and the Fed added hikes. That is the worst combination for a liquidity-driven asset. Leveraged long positions have been heavily wiped out, with Q4 liquidations near $10B (n103). That usually happens near bottoms, but Strategy trading 32% below the value of its bitcoin (n74) means the biggest corporate buyer can't keep buying the same way. A structural source of demand is gone. I'd stay in IBIT rather than altcoins for any re-entry because SOL, BNB and TON are falling faster with no extra evidence behind them. What changes my mind is two consecutive daily closes above $50K with confirmed net ETF inflows on both days. Then I'd buy a 1% starter. What newer investors miss is that a 35% drop makes something cheaper, not cheaper with a reason to rise. The Kalshi 'Santa rally' odds (n9) are a bet, not evidence.",
+    "catalysts": [
+     "Daily spot BTC ETF flows (Farside); 9–10 Dec totals still unconfirmed",
+     "Fri 11 Dec 14:00 ET: Waller",
+     "Mon 14 Dec: CFTC retail-crypto comment deadline",
+     "Wed 16 Dec: retail sales",
+     "19 Jan: Coinbase quantum-security wallet migration deadline"
+    ],
+    "risks": [
+     "A sharp short squeeze toward $55–63K that I miss",
+     "Missing a genuine bottom signal (n52) after a leverage flush",
+     "The reported $379M of post-hike inflows (n112) turns into a sustained trend"
+    ],
+    "entry": "No buy. Cancel any pending IBIT order. Check each daily close (00:00 UTC) and ETF flows against the new trigger.",
+    "invalidation": "Two consecutive daily closes above $50K with net positive spot BTC ETF flows on both days means buy a 1% IBIT starter. A daily close below $45K keeps me out until the weekend low near $40.8K has held for a week.",
+    "horizon": "weeks",
+    "conviction": "medium",
+    "sizing": "0% new exposure now. Starter of 1% on the trigger, maximum 2%."
+   }
+  ],
+  "prior_ideas_review": "**1. IEF tranche / SGOV: skipped, as designed. Keep SGOV.** The tranche needed two conditions. Core CPI passed at 0.2% m/m. The dots failed: the 2027 median rose to 4.6%, two more hikes, which was the explicit 'skip' trigger. Holding SGOV was correct. IEF gained 0.28% Thursday and 1.25% on the week, so we gave up a little. But the 10-year never broke 4.85%, the 30-year auction tailed, and bonds didn't rally on a 3% equity drop. I'm dropping the IEF tranche until PPI and retail sales next week. SGOV carries forward as idea 1.\n\n**2. SMH trim: worked, and the final step has now triggered.** The $440 limit never filled; SMH is now $413.49. Broadcom beat (revenue +97%, guide about $38.7B), but SMH still fell 5.11% to close below $415. That fires the 'sell the rest at the next open' rule. Neither rebuild condition came close: SMH is far below $455 and $440. SMH is down 11.87% on the week, so de-risking saved real money. Execute Friday; carried forward as idea 2.\n\n**3. IBIT starter: correctly not triggered.** BTC missed the $50K close (n84) and fell to $47,434, so the 5.6% drop cost us nothing. The price is now at the $47K reset level and the rule is void. It's replaced by a stricter trigger in idea 3: two closes above $50K with confirmed ETF inflows on both days.",
+  "lesson": {
+   "concept": "When the Fed is the shock, bonds stop hedging stocks",
+   "explanation": "Usually Treasuries rally when stocks fall. The selloff is about growth, and investors expect the Fed to cut. When the selloff is caused by tighter policy or sticky inflation, bonds can't rally much, because the thing hurting stocks is higher rates. Stocks and bonds then move together, and the only reliable cushions are very short bills and the dollar. Check which kind of selloff you're in before assuming your bond holdings will protect you.",
+   "todays_example": "On Thursday the S&P fell 2.91%, but the 10-year moved just 0.8bp (TLT +0.59%). High yield fell 0.51%, gold 2.54% and bitcoin 5.6%. Only the dollar (+0.96%) and T-bills (3-month 4.36%) held up, which is why idea 1 uses SGOV rather than IEF."
+  },
+  "watchlist": [
+   {
+    "time": "Fri 11 Dec 02:00 ET",
+    "event": "UK GDP m/m (forecast 0.1%, previous 0.2%)"
+   },
+   {
+    "time": "Fri 11 Dec 09:30 ET",
+    "event": "Execute the SMH sale at the open (idea 2); proceeds to SGOV"
+   },
+   {
+    "time": "Fri 11 Dec 09:40 ET",
+    "event": "Fed's Goolsbee speaks (single source, unconfirmed)"
+   },
+   {
+    "time": "Fri 11 Dec 14:00 ET",
+    "event": "Fed's Waller speaks, with Cook around 14:15 ET. Any hint the 2027 hikes are negotiable matters for bills vs IEF."
+   },
+   {
+    "time": "Daily, 00:00 UTC",
+    "event": "BTC daily close vs $50K (re-entry trigger) and $45K (deeper-avoid level); confirm spot ETF flows for 9–10 Dec on Farside"
+   },
+   {
+    "time": "Mon 14 Dec",
+    "event": "White House inquiry into Fed Governor Cook meets; CFTC retail-crypto comment deadline"
+   },
+   {
+    "time": "Mon 14 Dec after close",
+    "event": "Oracle earnings (estimated EPS $1.56): the AI capex and financing test for rebuilding SMH"
+   },
+   {
+    "time": "Tue 15 Dec 08:30 ET",
+    "event": "PPI and Empire State survey; Heico earnings after close"
+   },
+   {
+    "time": "Wed 16 Dec",
+    "event": "Retail sales, industrial production, flash PMIs. The growth test for rotating SGOV into IEF."
+   },
+   {
+    "time": "Thu 17 Dec 08:30 ET",
+    "event": "Jobless claims, housing starts, Philly Fed, import prices"
+   },
+   {
+    "time": "Ongoing",
+    "event": "Hormuz/Fujairah tanker attacks and next Wednesday's EIA inventories for Brent around $88–90"
+   }
+  ],
+  "top_headline_ids": [
+   "n17",
+   "n26",
+   "n29",
+   "n18",
+   "n86",
+   "n135",
+   "n78",
+   "n63",
+   "n103",
+   "n7"
+  ]
+ },
+ "headlines": [
+  {
+   "id": "n2",
+   "title": "S&P 500 sinks 2.91% as Dow slides 3.13% and Nasdaq falls 3.03%",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Zdm5lZFZ6eTZKNE42Q2lkWEIzR3NNdktKM0FrZHJ3alg0S29WV1pkUmtDZGZSX0pFZXNjUmsxZUJldXRKcVlGSHVKMElId0xCdTRyTG9ReHdkSGkzTWJEZFFzdGg5My1RZXBV?oc=5",
+   "source": "CEO Economy",
+   "category": "equities",
+   "published": "2026-12-10T22:22+00:00"
+  },
+  {
+   "id": "n3",
+   "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "source": "CNBC Top News",
+   "category": "equities",
+   "published": "2026-12-10T22:21+00:00"
+  },
+  {
+   "id": "n7",
+   "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcWttZldfbVowZ3o2YU9FYzdqbGdCRkZjclJVbjdvMXU1cTUwM2JyT0RzX2VIRENQYXZFNGpteEU3aHh5TWloSFNYcHBpNXFoVlJzeDZhdmVNdmRYclpOazNnX2dPTzhrdGpNcVpMamc2NGU3WVF5dmVLQ3g3Ti1kUmdzdExlcjNLYUxoV0hoNkRLSzUwWFBxWEFoSU9tcHVpd1dZSEE4TWZPeWNzaGJBbUtkQTBiX1c4VnZ6ZmJldnE4aWtoNVFMZlFOOHFHWmhE?oc=5",
+   "source": "Yahoo Finance Singapore",
+   "category": "rates",
+   "published": "2026-12-10T22:12+00:00"
+  },
+  {
+   "id": "n14",
+   "title": "Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZjkzaTNZM1JxdzVncjBYSjVBUzF3b3MzSFA1b3ZQOV8zNkpZNl8xNWU3Wl9jWnpLajI3RjdZSVBKVEx6aDA2cEJiWkc4bTNPX1JEdU9CNWl1OXhfYVNDTUJ5Y0dOM2FScnl4SVliTl94Skl4STlGMnBPZlpoNEQ1V25hcEVQTV9Zc3BpNVVnRlVXbWVNU3gtbUF3em5JVlVfMFpkXw?oc=5",
+   "source": "Bitcoin News",
+   "category": "crypto",
+   "published": "2026-12-10T21:52+00:00"
+  },
+  {
+   "id": "n17",
+   "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+   "source": "Reuters",
+   "category": "equities",
+   "published": "2026-12-10T21:46+00:00"
+  },
+  {
+   "id": "n18",
+   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+   "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "category": "equities",
+   "published": "2026-12-10T21:39+00:00"
+  },
+  {
+   "id": "n19",
+   "title": "Bitcoin price crashes 45.8% in 2026 after 2025 loss: Why BTC USD needs an 84% rally by year-end to avoid first back-to-back annual losses and how the four-year halving cycle faces its biggest test",
+   "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOakxhUFRCeFdLWGVieVdGWUZKT25aRW8xaHFNeE83bHZkNVlhMzQ4ZEJnMU1US0RER2kxUEdIOVNwa19oUklDSlEwQXJ6Mm0tN210eF9rRk1ZZ3NMUkhZY0dsS0FzVTRMNldST0xjX0FhUkNKZF9Vc2dudXZhUXFGaXJvZ3NTMmh2djN1WTU4djBYeTJRV1otN1lEVjBzQ2tWUlFNa2N0NGNGenBCNGtnczhkWF9SZHBDYkpuLXlOYnhGRWNTUUNIa3U3ckZMTk1xSjRGR2hBSE80cXd2NUNiV0VEYmhhZ1RvbHJtaFZmQkx0R1JfTlR5ZTRIVXBNT3lTUUNGbnUyLWczdmU1b2JkMjZIdmdoQVU4MnNLX3pyX1N0RERmNXBTSk9QaERKNU1SYUllUExQdTFzTjJGRU5rbzRGbjlUUzljZ3ZVcXZnSi1xdU5Ldjg1cFo1N0xoUXE3OUhiYzc3cXA2NXBfMXNqbEtqN1RrNXVwQkE?oc=5",
+   "source": "The Economic Times",
+   "category": "crypto",
+   "published": "2026-12-10T21:37+00:00"
+  },
+  {
+   "id": "n26",
+   "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+   "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "category": "equities",
+   "published": "2026-12-10T21:28+00:00"
+  },
+  {
+   "id": "n29",
+   "title": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
+   "url": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "category": "equities",
+   "published": "2026-12-10T21:24+00:00"
+  },
+  {
+   "id": "n30",
+   "title": "Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
+   "url": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "category": "equities",
+   "published": "2026-12-10T21:22+00:00"
+  },
+  {
+   "id": "n41",
+   "title": "Solana and Ethereum each add nearly $900M in stablecoin market cap in a week, Token Terminal data shows",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90R01YYUZQdHQwanlCOWlLeVpJSWpjTFVCdTQ1QWw0ZHdEUFlkdy02VnRHcEhqc2xXa0w5UWtiZDJVMWFMdTVVZjNQVFNaUU9lLWY3MFozMDNFdzh3dF8yRElnNzVXMWVHTXF1MjcwTnBJRGJBS3JaUEpFNTA?oc=5",
+   "source": "Crypto Briefing",
+   "category": "crypto",
+   "published": "2026-12-10T21:12+00:00"
+  },
+  {
+   "id": "n58",
+   "title": "Fed's Warsh doesn't want to take on his board, Trump says",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
+   "source": "Reuters",
+   "category": "rates",
+   "published": "2026-12-10T20:39+00:00"
+  },
+  {
+   "id": "n63",
+   "title": "Oil settles higher as tanker attacks outweigh oversupply concerns",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZRWlRfZW1EWVpBdklsYjBjc2VRbW0zRndGNUt5MzMydnl0SlAyNV9TWDVDbFYzNkVCOUluYVltRVhUNThhSmRtWUVRWWtsN2pzbi15cGZ5dWdsbzBlRFJKdTQwRnVBMlNMZzNBcHR3ektmTHJpd05vcVFSRE0waGpfYThjb3U4ZnRvd2dIeFdHb1hnSU4yTXFuUjdxWDg?oc=5",
+   "source": "Reuters",
+   "category": "oil",
+   "published": "2026-12-10T20:20+00:00"
+  },
+  {
+   "id": "n71",
+   "title": "Crude Oil Prices Expected to Ease in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWtzUWdMdG11aF92SGNjT0FTUlVjQWlNTXlHV1J1VlFlaUU5NERkbjdESkI2Y1o5MUd3cm04WGMwQ1lFaGEzR2F0NkF0NmtMQThVcnd2RVdLeGlYVHI4STRhS1hkemQ4VkZFeVM2OGdiWTdMSnJwbXJ3VWl0VlROWDc5M1pzR3p1eGVkcWV5Q1JfVnlfMnVfX3pjRTBxT3R3N1RXOTd1Q210V3hsTmRZVFdNeXFBckRLVEV2bXB5bmR2c2F1SUxSUXdn?oc=5",
+   "source": "WSJ",
+   "category": "oil",
+   "published": "2026-12-10T20:07+00:00"
+  },
+  {
+   "id": "n74",
+   "title": "Strategy Stock Trades 32% Below Its Bitcoin Holdings as Only 7.5% of Raised Cash Buys BTC",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQnlJMG9ZbF9XNUVoUFBJN3RUWEk1aHZDSWhXUFhONEZBN01rWWdjU0d3Z2g4dk9GS1podjBselhTcWx2Z3NxTkh4LWRZdGItb0dPMU9hMmJacFQxUndjY2w2QUJtanpwSWVNR2FlWk1rVHBVc0hybGJlMG92cWcyNUJYOV9xTzY2cngwV3BNQVVSVkZaZ3BkZU5DN3p6TlFYeE5QdkxVSDVDNkk?oc=5",
+   "source": "PrimeXBT",
+   "category": "crypto",
+   "published": "2026-12-10T20:02+00:00"
+  },
+  {
+   "id": "n77",
+   "title": "JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVJhbFBqZ2FkOWNMdlEzQU1sSlZvQ0ZhMDBYY1I5NHRLY01mWGxxcmpLZ19RSXJ6XzlNUDdJejJkSzNnalc1ZHBuNGtiaC15NzZ0SFF2NnZBc0x5NmJXdUd0ejRuMWNKM1k2alRSU29HUDZZdW9fdHlERm9ZUlM1RlpubVRiTVQ0ZkZPanZORm05aGRRWENveDlGNWlhUlUtUDJR?oc=5",
+   "source": "Yahoo Finance",
+   "category": "crypto",
+   "published": "2026-12-10T20:00+00:00"
+  },
+  {
+   "id": "n78",
+   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+   "source": "CNBC Top News",
+   "category": "equities",
+   "published": "2026-12-10T19:51+00:00"
+  },
+  {
+   "id": "n79",
+   "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+   "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+   "source": "CNBC Top News",
+   "category": "equities",
+   "published": "2026-12-10T19:47+00:00"
+  },
+  {
+   "id": "n80",
+   "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+   "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+   "source": "Decrypt",
+   "category": "crypto",
+   "published": "2026-12-10T19:46+00:00"
+  },
+  {
+   "id": "n84",
+   "title": "Bitcoin Price After the Fed Rate Hike: $50,000 Missed, Now the ECB Matters",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzdWhINEJyTHpxTU5Vb2xqQ0xLVTR4XzZGeGw0aXFDc3h1dzBDVTFGVFc4bmZ4dGstcmRId0dDR3FKdi1GTlB6Y2Jfd05HUFlyUy0zdWhDY1luVlpUM1hwX3FkR3RsZFoxaFFMNmF0LWk3NHdNNEpJeHBNVWt4dw?oc=5",
+   "source": "CryptoTicker.io",
+   "category": "crypto",
+   "published": "2026-12-10T19:36+00:00"
+  },
+  {
+   "id": "n86",
+   "title": "Treasury yield curve flattens to two-year low, raising concerns over growth and Fed rate hikes",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPV3BmdXhPTTNOR1V1aEVnOTZmVE5kenZwaGdnMEU4YS15LVRNQWk3NzZQaWJrT3U3S09uNFFNVFNHOFAxWTFrblV2cFk0ZUdZMTVBeFpjNmNSVjJYOEhCa3o2X0tlRUtDako2bVpjUmV3aWRVLVZ1NVhTa3FSVjFaVVhnUl9fVFlGQlZicDdnQUpvbjJCR3BQamVHaEpxSWJQbExqdWxrWFd5b2RYRUctZ3dQSnBkTkRhQjJYakpYb2lEbUIzaUQ1Z3d6UlVBMTE3aElSUE5sWHAwbUREd2VBTUZyY0EyNFVBV2R2eTNxOThVT0pKbUpwMEF5Y0FfOFNRczFsUGRkREpMRzhuSFNWUNIBlgJBVV95cUxPZ1ZKZEZ6bXFwRG5YM2NVT3d4YkFIS0gwcV9LTW5aMG5RLUZBM25FOTBIcGdQOG80SVVoc0Rka1FmNklwcGJTYWdnV3Rpdzl3d2t6cEctclk1U214VlZOSnBwa2poYXNhUTJMSHBRdFhnUUQyeVJXMlgxTXRNYmUzMVZsSTJCbjV0cFd1VVNyS1hOZmNBRDFUcTlicUg1VGdyRGFFeDVhLUZWcUJYWlZTcHpiaWptWHJJUHg3UVFHTjFVRWFraFVEZUNhTWM3bGlTVG1UdU1reXZvMUdNY3ItTElzOXQxUnFmYWRZbnhsRUM3MWxFWEotN2F6U2RQVFQyTDRNYlBpdWtYY1ZlT3lMZ2VaMmJKQQ?oc=5",
+   "source": "The Economic Times",
+   "category": "rates",
+   "published": "2026-12-10T19:33+00:00"
+  },
+  {
+   "id": "n91",
+   "title": "CENTCOM Says Gulf Partners Moved More Than 2 Billion Barrels Under U.S. Protection as Brent Futures Hold Near $90",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNjhYNGFQbXFIVlBhYlJwcFVrLUdMVmhEdlpiV0xUcXFjSUVGWkxUOERVVDBmTlVfRzVfdDZQTk1EbUI1WDJXQ0hHNk8zSzFYSkpYUnhUcll0SGhTWnpoazJ3THBaaU9xd1Z6OUFkYUFLSlVjby1zUGZuekFMaHUxZVN4TFI2dVlCODl5TUxsckRpSUxVSWpqQkZ1Q0ZETE0xT213eEZUd2NvMno5Mnk0dUNrb3pmWVlXbVVwb0I5aUt2LUhOYzl2NWNHT0pBMWw2SEl0YTh3X2I4bEhSRnNpWmxn?oc=5",
+   "source": "Energy News Beat",
+   "category": "oil",
+   "published": "2026-12-10T19:22+00:00"
+  },
+  {
+   "id": "n94",
+   "title": "Market movers: Broadcom, Birkenstock, Adobe, Caterpillar...",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMjJpZWg5eU41Q05lMm9uWHdVNkQzTmtKOWctTlRMcWZzbG5aZXdrNjJxdTkyWlB6Y00tQnhaWlNqeDVIbF8xS0N5WVRhTDZJaHdnejhFR2hOaWxWMXhPS090VWJVc2RNXzhxMWJBYW45bGdrYVIzclZtWmtidUdwQ0FKZXBEbWxXTmxXOFpXVXNJRk5pTkhyX0tZVHQ1dno1NFV0UE5OZmwyQnlUR2xqYmFQRjZGZ3hJcF8xbzY2S3I?oc=5",
+   "source": "Proactive financial news",
+   "category": "equities",
+   "published": "2026-12-10T19:20+00:00"
+  },
+  {
+   "id": "n103",
+   "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdlZvLWR4VTNDWDVwbk9PN3RBeGtJbndMZ0lTUzlRRDQ4bVJodjF3QWpLR1IwZ1liNzJlTWpqWkNWQ2dONjQ3MGVuVy1mTlNVVDVVNC1iQ1Z0bkFQZVlvZzZ6dGpQWW1TYmc2YU1XZGEtTVdUdVdPdmtSa2xsUk5uTGlhNzJ3ZC1sU1Z0X01WWnFHeklmVmVackpzX2R0ZVZsTmgyWVZhNms2QUVjM2hpVkVjclNTNVkxVGswTkl0X2VGQQ?oc=5",
+   "source": "The Block",
+   "category": "crypto",
+   "published": "2026-12-10T18:57+00:00"
+  },
+  {
+   "id": "n112",
+   "title": "Crypto Market Rebounds as ETF Inflows Reach $379 Million After Fed Hike",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54ZlduYkhxbmM4UXNvN2F1eEF3bzZKM0REOUd2LUwzcnpXSWlmWXNnNTFYblpPQ3pVYktZZmRTNTAzVDJUNGtQTmZhQ0F5N1VjaTVkUzZNUXZfZw?oc=5",
+   "source": "www.tokenpost.com",
+   "category": "crypto",
+   "published": "2026-12-10T18:16+00:00"
+  },
+  {
+   "id": "n125",
+   "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5",
+   "source": "WSJ",
+   "category": "rates",
+   "published": "2026-12-10T17:13+00:00"
+  },
+  {
+   "id": "n135",
+   "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+   "source": "Reuters",
+   "category": "rates",
+   "published": "2026-12-10T16:40+00:00"
+  },
+  {
+   "id": "n155",
+   "title": "Cracks in the AI Boom Are Heralding a Bond Rally",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUm05dnJFOUJuX09RSzdZOUp1dkdYUlAxeW5mMnEyTk5ReHl5b3RMN25uSlM3UFloZ3NkMVVuVlJqQjFRZ19kQ2JNdVZ3NjBxa0cwUTlDZ18ydUgwd2tDemUya3htR3U4QzMxVnNHbWw4X3dqRVhwRzlRbEpNb1NHN0p5RlNYcTdRLU16TWI5bExIaWc5TDRRX2pPMlBaQTR0YkF2bG9qTjdyb2JrZ3Z3RzBxMjU?oc=5",
+   "source": "Bloomberg",
+   "category": "rates",
+   "published": "2026-12-10T14:54+00:00"
+  },
+  {
+   "id": "n159",
+   "title": "Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Owners-Grow-Increasingly-Wary-of-Transfers-Outside-Hormuz.html",
+   "source": "OilPrice.com",
+   "category": "oil",
+   "published": "2026-12-10T14:30+00:00"
+  },
+  {
+   "id": "n161",
+   "title": "OPEC Oil Production Declines in November",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xWnVaMjdPeHhMeFdQa1dxS1hMX3U3a1M3cElfVmRLTXFMTmhmWjNaeWZoaEZKd2JZRjBZSG1yUDNpTmlrN28xSldn?oc=5",
+   "source": "صحيفة مال",
+   "category": "oil",
+   "published": "2026-12-10T13:58+00:00"
+  },
+  {
+   "id": "n165",
+   "title": "Oil Touches Pre-War Levels on Rising Middle East Supply",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc0x2dW5mVTB6dmR1TU9yVGVfaGxUdHlBTU83NG1fVmVlaThzczFFSXJRb2l6MDJrOFc4bXJXWFNzRklySEg5eUp4bXBtbXRnUjk4NzV6THJWdUhiWkJfX3N1b0tLRU5DeHpfSUxzc09rY2dQeFU0ek16SDJObmpYYzZXY2VCMTdNdmg1N3A1VQ?oc=5",
+   "source": "EnergyNow.com",
+   "category": "oil",
+   "published": "2026-12-10T13:47+00:00"
+  },
+  {
+   "id": "n168",
+   "title": "OUTLOOK RAISED: Barclays Raises 2027 Brent Crude Outlook to $88/bbl on Tight Supply Outlook",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNEU0RjkwVkEzMVR5TkRTUldfdUlzSlN2S01KUlViQ3B4b2NiMmRXWnBvWjFzeUc4aV95VzU5ZW9mcl9NTnNxdC1RdDdfQ2U1NFRmUUFiV3NTb3F4N09MNGF3YUR3andfNmp0a3hHUEI2TlBZeVd5LUxCcEhVRzhLcWJJb3ptUDEwdjd6OWdibXYyYmFKOC0wc0N0TmJQVlhITmhJdmJmUVQ1M0JFbHg3MTYzQkRpZERhNkZR?oc=5",
+   "source": "EnergyNow",
+   "category": "oil",
+   "published": "2026-12-10T13:35+00:00"
+  }
+ ],
+ "market": {
+  "quotes": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "group": "equities",
+    "kind": "price",
+    "last": 7046.57,
+    "change_1d": -2.91,
+    "change_1w": -4.85,
+    "change_1m": -6.31,
+    "as_of": "2026-12-10T21:26+00:00"
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq Composite",
+    "group": "equities",
+    "kind": "price",
+    "last": 23334.34,
+    "change_1d": -3.03,
+    "change_1w": -5.81,
+    "change_1m": -6.91,
+    "as_of": "2026-12-10T22:15+00:00"
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "group": "equities",
+    "kind": "price",
+    "last": 49148.59,
+    "change_1d": -3.13,
+    "change_1w": -3.93,
+    "change_1m": -5.9,
+    "as_of": "2026-12-10T21:31+00:00"
+   },
+   {
+    "symbol": "^RUT",
+    "label": "Russell 2000",
+    "group": "equities",
+    "kind": "price",
+    "last": 2653.026,
+    "change_1d": -2.99,
+    "change_1w": -4.52,
+    "change_1m": -5.97,
+    "as_of": "2026-12-10T21:32+00:00"
+   },
+   {
+    "symbol": "ES=F",
+    "label": "S&P 500 futures",
+    "group": "equities",
+    "kind": "price",
+    "last": 7040.25,
+    "change_1d": -3.08,
+    "change_1w": -5.06,
+    "change_1m": -6.68,
+    "as_of": "2026-12-10T21:59+00:00"
+   },
+   {
+    "symbol": "NQ=F",
+    "label": "Nasdaq 100 futures",
+    "group": "equities",
+    "kind": "price",
+    "last": 25934.0,
+    "change_1d": -3.53,
+    "change_1w": -6.23,
+    "change_1m": -6.83,
+    "as_of": "2026-12-10T21:59+00:00"
+   },
+   {
+    "symbol": "^VIX",
+    "label": "VIX",
+    "group": "equities",
+    "kind": "price",
+    "last": 26.23,
+    "change_1d": 26.53,
+    "change_1w": 42.09,
+    "change_1m": 49.97,
+    "as_of": "2026-12-10T21:15+00:00"
+   },
+   {
+    "symbol": "XLK",
+    "label": "Tech (XLK)",
+    "group": "equities",
+    "kind": "price",
+    "last": 154.2,
+    "change_1d": -4.15,
+    "change_1w": -7.71,
+    "change_1m": -8.71,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "SMH",
+    "label": "Semis (SMH)",
+    "group": "equities",
+    "kind": "price",
+    "last": 413.49,
+    "change_1d": -5.11,
+    "change_1w": -11.87,
+    "change_1m": -14.5,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "XLF",
+    "label": "Financials (XLF)",
+    "group": "equities",
+    "kind": "price",
+    "last": 54.67,
+    "change_1d": -2.72,
+    "change_1w": -3.41,
+    "change_1m": -6.21,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "XLE",
+    "label": "Energy (XLE)",
+    "group": "equities",
+    "kind": "price",
+    "last": 61.79,
+    "change_1d": -1.64,
+    "change_1w": -1.66,
+    "change_1m": -0.68,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "XLV",
+    "label": "Health care (XLV)",
+    "group": "equities",
+    "kind": "price",
+    "last": 179.64,
+    "change_1d": -2.27,
+    "change_1w": -1.58,
+    "change_1m": -4.89,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "XLI",
+    "label": "Industrials (XLI)",
+    "group": "equities",
+    "kind": "price",
+    "last": 162.46,
+    "change_1d": -3.63,
+    "change_1w": -5.71,
+    "change_1m": -3.72,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "XLY",
+    "label": "Cons. discretionary (XLY)",
+    "group": "equities",
+    "kind": "price",
+    "last": 114.36,
+    "change_1d": -2.01,
+    "change_1w": -5.31,
+    "change_1m": -5.53,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "XLP",
+    "label": "Cons. staples (XLP)",
+    "group": "equities",
+    "kind": "price",
+    "last": 89.91,
+    "change_1d": -1.62,
+    "change_1w": -1.95,
+    "change_1m": -1.23,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "XLU",
+    "label": "Utilities (XLU)",
+    "group": "equities",
+    "kind": "price",
+    "last": 42.88,
+    "change_1d": -1.92,
+    "change_1w": -3.96,
+    "change_1m": -1.94,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "^IRX",
+    "label": "US 13-week bill",
+    "group": "rates",
+    "kind": "yield",
+    "last": 4.24,
+    "change_1d": -0.3,
+    "change_1w": 2.7,
+    "change_1m": 12.5,
+    "as_of": "2026-12-10T19:59+00:00"
+   },
+   {
+    "symbol": "^FVX",
+    "label": "US 5Y yield",
+    "group": "rates",
+    "kind": "yield",
+    "last": 4.775,
+    "change_1d": -0.3,
+    "change_1w": -14.8,
+    "change_1m": -3.2,
+    "as_of": "2026-12-10T19:59+00:00"
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "group": "rates",
+    "kind": "yield",
+    "last": 4.929,
+    "change_1d": -0.8,
+    "change_1w": -14.7,
+    "change_1m": -5.4,
+    "as_of": "2026-12-10T19:59+00:00"
+   },
+   {
+    "symbol": "^TYX",
+    "label": "US 30Y yield",
+    "group": "rates",
+    "kind": "yield",
+    "last": 5.303,
+    "change_1d": -0.9,
+    "change_1w": -11.5,
+    "change_1m": -4.7,
+    "as_of": "2026-12-10T19:59+00:00"
+   },
+   {
+    "symbol": "SHY",
+    "label": "1-3Y Treasuries (SHY)",
+    "group": "rates",
+    "kind": "price",
+    "last": 81.32,
+    "change_1d": 0.05,
+    "change_1w": 0.27,
+    "change_1m": 0.0,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "IEF",
+    "label": "7-10Y Treasuries (IEF)",
+    "group": "rates",
+    "kind": "price",
+    "last": 91.52,
+    "change_1d": 0.28,
+    "change_1w": 1.25,
+    "change_1m": 0.56,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "TLT",
+    "label": "20Y+ Treasuries (TLT)",
+    "group": "rates",
+    "kind": "price",
+    "last": 81.55,
+    "change_1d": 0.59,
+    "change_1w": 2.1,
+    "change_1m": 0.83,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "LQD",
+    "label": "IG credit (LQD)",
+    "group": "rates",
+    "kind": "price",
+    "last": 103.75,
+    "change_1d": 0.09,
+    "change_1w": 0.76,
+    "change_1m": -0.13,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "HYG",
+    "label": "High yield (HYG)",
+    "group": "rates",
+    "kind": "price",
+    "last": 75.95,
+    "change_1d": -0.51,
+    "change_1w": -0.5,
+    "change_1m": -1.59,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "group": "oil",
+    "kind": "price",
+    "last": 89.59,
+    "change_1d": -0.12,
+    "change_1w": -3.6,
+    "change_1m": -2.08,
+    "as_of": "2026-12-10T21:59+00:00"
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "group": "oil",
+    "kind": "price",
+    "last": 81.37,
+    "change_1d": -0.78,
+    "change_1w": -3.54,
+    "change_1m": -5.43,
+    "as_of": "2026-12-10T21:59+00:00"
+   },
+   {
+    "symbol": "BNO",
+    "label": "Brent oil fund (BNO)",
+    "group": "oil",
+    "kind": "price",
+    "last": 58.76,
+    "change_1d": -0.19,
+    "change_1w": -3.23,
+    "change_1m": 0.69,
+    "as_of": "2026-12-10T21:00+00:00"
+   },
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "group": "oil",
+    "kind": "price",
+    "last": 3705.4,
+    "change_1d": -2.54,
+    "change_1w": -1.74,
+    "change_1m": -8.06,
+    "as_of": "2026-12-10T21:59+00:00"
+   },
+   {
+    "symbol": "DX-Y.NYB",
+    "label": "US dollar index",
+    "group": "oil",
+    "kind": "price",
+    "last": 105.654,
+    "change_1d": 0.96,
+    "change_1w": 0.58,
+    "change_1m": 3.35,
+    "as_of": "2026-12-10T22:16+00:00"
+   },
+   {
+    "symbol": "BTC",
+    "label": "Bitcoin (BTC)",
+    "group": "crypto",
+    "kind": "price",
+    "last": 47434,
+    "change_1d": -5.58,
+    "change_1w": -9.82,
+    "change_1m": -35.75,
+    "as_of": "2026-12-10T22:25+00:00"
+   },
+   {
+    "symbol": "ETH",
+    "label": "Ether (ETH)",
+    "group": "crypto",
+    "kind": "price",
+    "last": 1463.19,
+    "change_1d": -2.9,
+    "change_1w": -9.56,
+    "change_1m": -29.03,
+    "as_of": "2026-12-10T22:25+00:00"
+   },
+   {
+    "symbol": "SOL",
+    "label": "Solana (SOL)",
+    "group": "crypto",
+    "kind": "price",
+    "last": 58.92,
+    "change_1d": -5.06,
+    "change_1w": -13.93,
+    "change_1m": -29.4,
+    "as_of": "2026-12-10T22:25+00:00"
+   },
+   {
+    "symbol": "BNB",
+    "label": "BNB",
+    "group": "crypto",
+    "kind": "price",
+    "last": 443.83,
+    "change_1d": -2.49,
+    "change_1w": -13.88,
+    "change_1m": -34.46,
+    "as_of": "2026-12-10T22:25+00:00"
+   },
+   {
+    "symbol": "XRP",
+    "label": "XRP",
+    "group": "crypto",
+    "kind": "price",
+    "last": 0.789379,
+    "change_1d": -3.17,
+    "change_1w": -8.01,
+    "change_1m": -25.51,
+    "as_of": "2026-12-10T22:25+00:00"
+   },
+   {
+    "symbol": "ADA",
+    "label": "Cardano (ADA)",
+    "group": "crypto",
+    "kind": "price",
+    "last": 0.125537,
+    "change_1d": -3.5,
+    "change_1w": -10.13,
+    "change_1m": -27.84,
+    "as_of": "2026-12-10T22:25+00:00"
+   },
+   {
+    "symbol": "AVAX",
+    "label": "Avalanche (AVAX)",
+    "group": "crypto",
+    "kind": "price",
+    "last": 5.64,
+    "change_1d": -2.05,
+    "change_1w": -8.88,
+    "change_1m": -31.87,
+    "as_of": "2026-12-10T22:25+00:00"
+   },
+   {
+    "symbol": "SUI",
+    "label": "Sui (SUI)",
+    "group": "crypto",
+    "kind": "price",
+    "last": 0.579685,
+    "change_1d": -2.68,
+    "change_1w": -9.87,
+    "change_1m": -28.75,
+    "as_of": "2026-12-10T22:25+00:00"
+   },
+   {
+    "symbol": "GRAM",
+    "label": "Toncoin (TON)",
+    "group": "crypto",
+    "kind": "price",
+    "last": 0.751318,
+    "change_1d": -4.0,
+    "change_1w": -14.2,
+    "change_1m": -33.31,
+    "as_of": "2026-12-10T22:25+00:00"
+   }
+  ],
+  "treasury_curve": {
+   "date": "12/10/2026",
+   "curve": {
+    "3 Mo": 4.36,
+    "6 Mo": 4.54,
+    "1 Yr": 4.7,
+    "2 Yr": 4.78,
+    "5 Yr": 4.78,
+    "10 Yr": 4.93,
+    "30 Yr": 5.3
+   },
+   "change_bp": {
+    "3 Mo": -2.0,
+    "6 Mo": 0.0,
+    "1 Yr": 0.0,
+    "2 Yr": 0.0,
+    "5 Yr": 0.0,
+    "10 Yr": 1.0,
+    "30 Yr": -1.0
+   },
+   "spread_2s10s_bp": 15.0,
+   "spread_3m10y_bp": 57.0
+  },
+  "missing": [],
+  "fetched_at": "2026-12-10T22:26+00:00"
+ },
+ "sources": {
+  "headlines_considered": 180,
+  "live_sources": 19,
+  "total_sources": 21,
+  "earnings_events": 8,
+  "economic_events": 41,
+  "web_research": true
+ },
+ "model": "claude-opus-5-5"
+}
